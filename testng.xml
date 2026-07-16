@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="RestAssured">
+    <test name="Api test">
+        <classes>
+            <class name="tests.createBookingId"/>
+            <class name="tests.createToken"/>
+            <class name="tests.Deleteid"/>
+            <class name="tests.getBookingId"/>
+            <class name="tests.partialUpdateid"/>
+        </classes>
+    </test>
+</suite>
